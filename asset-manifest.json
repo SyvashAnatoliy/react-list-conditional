@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-list-conditional/static/css/main.e6c13ad2.css",
+    "main.js": "/react-list-conditional/static/js/main.55dac435.js",
+    "index.html": "/react-list-conditional/index.html",
+    "main.e6c13ad2.css.map": "/react-list-conditional/static/css/main.e6c13ad2.css.map",
+    "main.55dac435.js.map": "/react-list-conditional/static/js/main.55dac435.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.55dac435.js"
+  ]
+}
